@@ -1,4 +1,3 @@
-﻿# reto-tecnico-alicorp
 # Reto Alicorp · Cómo utilicé la ingeniería de prompts para resolver el reto
 
 Mi primera tarea fue definir cómo pedirle ayuda a la IA. Partí de una instrucción breve, la afiné con el propio modelo y usé el resultado para diseñar una estrategia de implementación. Después, delegué la ejecución por etapas en Codex y contrasté el trabajo generado con los criterios del reto.
