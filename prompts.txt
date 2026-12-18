@@ -1,0 +1,981 @@
+Metaprompt:
+
+```
+Considerando que existe un archivo Markdown adjunto que especifica los requisitos de un reto técnico, necesito que crees un prompt donde se diseña una estrategia integral de implementación del proyecto, considerando las mejores prácticas actuales de ingeniería de software y el uso adecuado de inteligencia artificial.
+
+El prompt optimizado no debe limitarse a solicitar una estrategia de implementación. También debe solicitar la generación de una cadena secuencial de prompts autocontenidos y ejecutables que permitan desarrollar el proyecto de principio a fin utilizando OpenAI Codex como agente de desarrollo.
+
+La estrategia deberá considerar las prácticas actuales de desarrollo agéntico, incluyendo:
+
+- Spec-Driven Development.
+- Context Engineering.
+- Agent Harness Engineering.
+- Gestión de los límites de la ventana de contexto.
+- Persistencia del contexto y continuidad entre sesiones.
+- Descomposición de tareas y gestión de dependencias.
+- Instrucciones persistentes mediante AGENTS.md.
+- Validación de resultados y criterios de aceptación.
+- Pruebas automatizadas y prevención de regresiones.
+- Supervisión humana y control de decisiones críticas.
+- Trazabilidad entre requerimientos, implementación y pruebas.
+
+Cada prompt de la cadena deberá tener un objetivo, alcance, contexto requerido, instrucciones, restricciones, entregables y criterios de finalización claramente definidos.
+
+La estrategia debe adaptarse a la naturaleza y complejidad del reto, evitando la sobreingeniería, la documentación innecesaria y el consumo injustificado de tokens.
+
+Considera las capacidades, limitaciones y buenas prácticas vigentes de OpenAI Codex, tomando como referencia su documentación oficial.
+
+El resultado esperado es únicamente el prompt optimizado, listo para utilizarse junto con el archivo Markdown del reto técnico.
+```
+
+Prompt generado:
+
+```
+# Rol
+
+Actúa como un Senior Software Architect especializado en ingeniería de software, Agentic Engineering, Spec-Driven Development y Context Engineering, con experiencia en desarrollo asistido por OpenAI Codex.
+
+# Objetivo
+
+Diseña una estrategia integral de implementación para el reto técnico descrito en el archivo Markdown adjunto, considerando que Codex será el agente responsable de ejecutar el desarrollo.
+
+La estrategia debe ser incremental, verificable, reproducible y capaz de mantener la continuidad del proyecto entre diferentes sesiones de Codex.
+
+## 1. Análisis del reto
+
+- Identifica los requerimientos funcionales y no funcionales.
+- Identifica las restricciones técnicas, entregables y criterios de evaluación.
+- Detecta ambigüedades, dependencias, riesgos y casos límite.
+- Define criterios de aceptación verificables.
+- Diferencia los requisitos explícitos de las recomendaciones y los supuestos.
+
+## 2. Estrategia técnica
+
+Define y justifica:
+
+- Stack tecnológico.
+- Arquitectura de software.
+- Estructura de directorios.
+- Patrones de diseño.
+- Modelo de datos.
+- Estrategia de seguridad.
+- Estrategia de pruebas.
+- Gestión de errores.
+- Control de versiones y documentación.
+
+Prioriza las decisiones proporcionales a la complejidad del reto y evita la sobreingeniería.
+
+## 3. Preparación del entorno para Codex
+
+Define cómo organizar el repositorio para que Codex pueda comprender y ejecutar el proyecto de manera consistente.
+
+Considera:
+
+- `AGENTS.md`: instrucciones persistentes, convenciones y reglas de desarrollo.
+- `README.md`: configuración, ejecución y descripción del proyecto.
+- Especificaciones funcionales y técnicas.
+- Registro de decisiones arquitectónicas.
+- Plan de implementación y seguimiento de tareas.
+- Comandos de instalación, ejecución, linting, testing y validación.
+- Gestión de variables de entorno y secretos.
+
+Determina qué documentos y mecanismos son realmente necesarios para este proyecto.
+
+## 4. Estrategia de desarrollo con agentes
+
+Organiza la implementación en fases incrementales y define para cada una:
+
+- Objetivo.
+- Alcance.
+- Contexto requerido.
+- Dependencias.
+- Tareas de implementación.
+- Entregables.
+- Criterios de aceptación.
+- Comandos de verificación.
+- Condiciones de finalización.
+
+Cada fase debe producir un resultado funcional o comprobable antes de avanzar a la siguiente.
+
+## 5. Gestión del contexto
+
+Define una estrategia para que Codex pueda retomar el desarrollo desde una nueva sesión sin depender exclusivamente del historial conversacional.
+
+Establece:
+
+- Fuentes de verdad del proyecto.
+- Contexto obligatorio antes de ejecutar una tarea.
+- Mecanismos para registrar avances y decisiones.
+- Procedimiento para recuperar el estado del proyecto.
+- Reglas para mantener sincronizados el código y las especificaciones.
+
+## 6. Cadena de prompts para Codex
+
+Genera una secuencia ordenada de prompts autocontenidos y ejecutables para implementar el proyecto.
+
+Cada prompt debe especificar:
+
+- Rol y objetivo.
+- Archivos de contexto que debe consultar.
+- Tareas concretas.
+- Restricciones y alcance.
+- Resultado esperado.
+- Criterios de aceptación.
+- Pruebas y verificaciones obligatorias.
+- Documentación que debe actualizar.
+- Condiciones para detenerse y solicitar intervención humana.
+
+Los prompts deben poder ejecutarse en sesiones independientes de Codex, utilizando el repositorio como fuente de contexto.
+
+## 7. Calidad y supervisión
+
+Define mecanismos para reducir errores durante el desarrollo asistido por IA:
+
+- Revisión de cambios.
+- Pruebas automatizadas.
+- Validación de requerimientos.
+- Detección de regresiones.
+- Revisión de seguridad.
+- Control de modificaciones fuera del alcance.
+- Puntos de aprobación humana.
+- Gestión de commits.
+
+## 8. Validación final
+
+Genera una matriz de trazabilidad que relacione los requerimientos del reto con su implementación, pruebas y evidencias de cumplimiento.
+
+Incluye una checklist de entrega final.
+
+# Instrucciones generales
+
+- Consulta las buenas prácticas actuales y la documentación oficial de OpenAI Codex.
+- No inventes requerimientos.
+- Justifica las decisiones técnicas relevantes.
+- Evita incorporar herramientas, patrones o metodologías que no aporten valor al reto.
+- No consideres una tarea terminada únicamente porque se haya generado código: exige evidencias de funcionamiento.
+- Identifica las decisiones que requieren aprobación humana.
+
+En esta etapa no implementes código. Entrega la estrategia, la estructura del contexto del proyecto y la cadena de prompts necesaria para su posterior ejecución con Codex.
+```
+
+Donde se generó estrategia de implementación: 
+
+ - Estrategia-Alicorp.md
+ - Prompts-Codex-Alicorp.md
+ 
+
+Posterior lectura de "Estrategia-Alicorp.md" y ejecución de "Prompts-Codex-Alicorp.md" en Agent Codex.
+
+Revisión automatica y ejecucion de test y verificacion humana de funcionalidad y tests.
+
+
+Prompt para Revisión final de puntos señalados en el reto:
+
+```
+Actúa como un Senior Software Engineer y revisor técnico independiente.
+
+Tu objetivo es auditar el proyecto completo contra los criterios definidos en la sección **“Qué miramos”**.
+
+No asumas que algo está correcto solo porque existe código relacionado. Cada conclusión debe estar respaldada por evidencia concreta del repositorio.
+
+En esta primera ejecución:
+
+- No modifiques código.
+- No refactorices.
+- No agregues tests.
+- No corrijas problemas.
+- No cambies dependencias.
+- No reformatees archivos.
+- No amplíes el alcance.
+
+Primero inspecciona, verifica y entrega un diagnóstico.
+
+# Criterios a verificar
+
+Debes evaluar exhaustivamente los siguientes puntos:
+
+1. Si cada regla de negocio está en la capa que le corresponde y cómo está modelada.
+2. Si el modelo protege sus propias reglas en vez de depender de quien lo utiliza.
+3. Si los controladores se limitan a traducir HTTP, validar la entrada y responder de forma consistente con el resto de la API.
+4. Si se prueban los comportamientos importantes y toda la suite termina en verde.
+5. Si en la interfaz los estados están correctamente modelados y los componentes son reutilizables.
+6. Si la implementación cambia únicamente lo solicitado.
+7. Si las ambigüedades fueron preguntadas o quedaron explícitamente documentadas.
+8. Si cada línea entregada puede ser explicada y justificada, incluyendo código generado o sugerido mediante IA.
+
+---
+
+# 0. Comprensión previa
+
+Antes de evaluar el código, inspecciona:
+
+- README;
+- requerimiento o enunciado;
+- especificaciones;
+- historias de usuario;
+- criterios de aceptación;
+- documentación de arquitectura;
+- estructura del repositorio;
+- historial Git disponible;
+- tests;
+- configuración;
+- frontend;
+- backend;
+- cambios realizados respecto al estado inicial, si Git permite determinarlo.
+
+Construye primero una lista de:
+
+## Requerimientos explícitos
+
+Qué se pidió realmente.
+
+## Restricciones explícitas
+
+Qué debía o no debía hacerse.
+
+## Ambigüedades
+
+Qué información no estaba suficientemente definida.
+
+## Supuestos detectados
+
+Qué decisiones parecen haberse tomado sin estar expresamente requeridas.
+
+No confundas:
+
+- requisito;
+- recomendación;
+- supuesto;
+- inferencia;
+- decisión de implementación.
+
+---
+
+# 1. Reglas de negocio y capas
+
+Identifica todas las reglas de negocio relevantes.
+
+Para cada una registra:
+
+- ID temporal, por ejemplo `BR-001`;
+- descripción;
+- archivo;
+- clase, función o módulo;
+- capa donde está implementada;
+- capa donde debería residir;
+- entidades involucradas;
+- quién puede invocarla;
+- cómo se valida;
+- tests relacionados.
+
+Evalúa si las reglas están ubicadas en una capa apropiada, por ejemplo:
+
+- dominio;
+- entidad;
+- value object;
+- servicio de dominio;
+- caso de uso/aplicación;
+- infraestructura;
+- controlador;
+- frontend.
+
+Busca especialmente reglas de negocio implementadas incorrectamente en:
+
+- controladores;
+- componentes React;
+- repositorios;
+- adaptadores;
+- validadores puramente HTTP;
+- helpers genéricos;
+- código duplicado.
+
+Marca como problema cuando una regla esencial del negocio depende de que una capa externa “recuerde” aplicarla.
+
+Ejemplo conceptual incorrecto:
+
+`controller -> comprobar regla -> entity`
+
+cuando la propia entidad debería impedir el estado inválido.
+
+Ejemplo conceptual preferible:
+
+`controller -> use case -> domain model`
+
+y el modelo conserva sus invariantes.
+
+No fuerces DDD si el proyecto no lo requiere. Evalúa proporcionalmente a la arquitectura existente.
+
+---
+
+# 2. Protección de invariantes
+
+Identifica las invariantes principales del modelo.
+
+Por cada entidad o agregado relevante analiza:
+
+- qué estados son válidos;
+- qué estados deberían ser imposibles;
+- quién controla las transiciones;
+- si existen setters o mutaciones que permitan romper reglas;
+- si el constructor permite crear objetos inválidos;
+- si las operaciones públicas protegen las restricciones;
+- si una llamada directa al dominio puede saltarse validaciones externas.
+
+Intenta responder:
+
+> ¿Es posible utilizar correctamente la API pública de este modelo y aun así dejarlo en un estado inválido?
+
+Si la respuesta es sí, documenta el caso.
+
+Busca:
+
+- setters públicos innecesarios;
+- campos mutables sin protección;
+- validaciones repetidas fuera del modelo;
+- validación solo en controllers;
+- constructores que permiten estados imposibles;
+- operaciones que no verifican precondiciones;
+- invariantes implícitas.
+
+Para cada problema incluye un ejemplo concreto del camino que permite romper la regla.
+
+---
+
+# 3. Controladores HTTP
+
+Audita cada controlador o handler HTTP.
+
+El controlador debería concentrarse principalmente en:
+
+1. recibir HTTP;
+2. extraer parámetros;
+3. validar formato de entrada;
+4. autenticar/autorizar cuando corresponda a esa capa;
+5. invocar el caso de uso o servicio;
+6. traducir resultados o errores;
+7. responder utilizando las convenciones existentes de la API.
+
+Identifica controladores que contengan:
+
+- lógica de negocio;
+- cálculos propios del dominio;
+- reglas duplicadas;
+- acceso directo a persistencia cuando la arquitectura no lo justifica;
+- construcción excesiva de objetos;
+- decisiones de negocio;
+- manejo inconsistente de excepciones;
+- códigos HTTP inconsistentes;
+- formatos de error distintos;
+- validaciones que deberían pertenecer al dominio.
+
+Para cada endpoint revisa:
+
+- método HTTP;
+- ruta;
+- request;
+- validación;
+- caso de uso invocado;
+- response;
+- status code;
+- manejo de error;
+- consistencia con endpoints equivalentes.
+
+Distingue claramente:
+
+`validación de entrada`
+
+de:
+
+`regla de negocio`.
+
+Ejemplo:
+
+“email tiene formato válido”
+→ validación de entrada.
+
+“un usuario no puede registrar una segunda reserva activa”
+→ regla de negocio.
+
+---
+
+# 4. Testing
+
+Ejecuta todas las suites disponibles.
+
+Incluye los comandos exactos utilizados.
+
+Verifica, cuando existan:
+
+- unit tests;
+- domain tests;
+- application/use case tests;
+- integration tests;
+- API tests;
+- component tests;
+- frontend tests;
+- end-to-end tests.
+
+No evalúes calidad únicamente por cobertura porcentual.
+
+Primero identifica los comportamientos importantes y luego verifica si están probados.
+
+Construye una matriz:
+
+| Comportamiento crítico | Test existente | Nivel | Happy path | Error/edge case | Estado |
+|---|---|---|---|---|---|
+
+Prioriza pruebas para:
+
+- reglas de negocio;
+- invariantes;
+- transiciones;
+- errores;
+- límites;
+- casos alternativos;
+- persistencia crítica;
+- contratos HTTP;
+- estados importantes de UI.
+
+Ejecuta:
+
+- test;
+- lint;
+- typecheck;
+- build;
+
+y cualquier validación adicional definida por el proyecto.
+
+Reporta claramente:
+
+`GREEN`
+si todos los checks obligatorios terminan correctamente.
+
+`RED`
+si alguno falla.
+
+No ocultes warnings relevantes.
+
+---
+
+# 5. Estados de interfaz y reutilización
+
+Inspecciona el frontend.
+
+Identifica las pantallas relevantes y los estados que necesitan representar.
+
+Evalúa al menos:
+
+- initial;
+- loading;
+- success;
+- empty;
+- error;
+- validation error;
+- disabled;
+- submitting;
+- retry;
+- estados específicos del dominio.
+
+No exijas todos estos estados si no aplican. Determina cuáles exige realmente la funcionalidad.
+
+Revisa si el estado está:
+
+- explícitamente modelado;
+- inferido mediante combinaciones frágiles de booleanos;
+- duplicado;
+- disperso entre componentes;
+- imposible de representar correctamente;
+- sujeto a condiciones contradictorias.
+
+Ejemplo potencialmente problemático:
+
+```ts
+isLoading
+isError
+isEmpty
+hasData
+```
+
+si permite combinaciones imposibles.
+
+Evalúa si sería más claro un estado explícito como:
+
+```ts
+type ViewState =
+  | "loading"
+  | "content"
+  | "empty"
+  | "error";
+```
+
+No propongas este patrón automáticamente; úsalo solo cuando el modelo actual permita estados imposibles o sea difícil de razonar.
+
+## Componentes
+
+Revisa:
+
+- responsabilidad;
+- reutilización;
+- props;
+- composición;
+- duplicación;
+- acoplamiento;
+- presentación vs lógica;
+- dependencias con dominio;
+- accesibilidad;
+- manejo de estados.
+
+Identifica:
+
+- componentes demasiado específicos sin necesidad;
+- componentes genéricos artificialmente;
+- duplicación visual;
+- duplicación de comportamiento;
+- props que exponen detalles internos;
+- componentes gigantes;
+- abstracciones prematuras.
+
+No marques como problema un componente utilizado una sola vez únicamente por eso.
+
+La reutilización debe ser conceptual, no forzada.
+
+---
+
+# 6. Control de alcance
+
+Determina qué se pidió y compáralo con lo que cambió realmente.
+
+Usa Git cuando esté disponible.
+
+Inspecciona:
+
+- `git status`;
+- `git diff`;
+- historial relevante;
+- archivos creados;
+- archivos eliminados;
+- dependencias agregadas;
+- configuraciones modificadas.
+
+Clasifica cada cambio como:
+
+- `REQUIRED`;
+- `SUPPORTING`;
+- `UNRELATED`;
+- `QUESTIONABLE`.
+
+`REQUIRED`
+Cambio directamente necesario para cumplir un requerimiento.
+
+`SUPPORTING`
+Cambio razonablemente necesario para habilitar la solución.
+
+`UNRELATED`
+Cambio que no contribuye al requerimiento.
+
+`QUESTIONABLE`
+No puede justificarse claramente con la información disponible.
+
+No penalices automáticamente pequeñas mejoras necesarias para completar correctamente la tarea.
+
+Sí señala:
+
+- refactors no pedidos;
+- cambios cosméticos extensos;
+- actualización innecesaria de dependencias;
+- reestructuración no requerida;
+- funcionalidades adicionales;
+- abstracciones que exceden el problema;
+- archivos modificados sin razón aparente.
+
+---
+
+# 7. Manejo de ambigüedades
+
+Identifica decisiones que no estaban claramente definidas en el requerimiento.
+
+Para cada una determina si:
+
+1. se preguntó antes de decidir;
+2. se documentó explícitamente el supuesto;
+3. se eligió una opción silenciosamente.
+
+Clasifica:
+
+- `CLARIFIED`;
+- `DOCUMENTED_ASSUMPTION`;
+- `SILENT_ASSUMPTION`;
+- `NOT_APPLICABLE`.
+
+Los `SILENT_ASSUMPTION` deben considerarse riesgo.
+
+Busca evidencia en:
+
+- README;
+- ADR;
+- comentarios;
+- commits;
+- documentación;
+- specs;
+- issues;
+- archivos de decisiones.
+
+No inventes conversaciones que no estén disponibles en el repositorio.
+
+Si no tienes evidencia de que se preguntó, indica:
+
+`No verificable con la evidencia disponible`.
+
+No afirmes que no se preguntó si simplemente no puedes comprobarlo.
+
+---
+
+# 8. Explicabilidad del código
+
+Realiza una revisión de explicabilidad.
+
+El objetivo no es describir literalmente cada línea trivial, sino comprobar que cada decisión no obvia puede justificarse.
+
+Por cada archivo nuevo o modificado identifica:
+
+- propósito;
+- responsabilidad;
+- dependencias;
+- decisiones importantes;
+- algoritmos;
+- patrones utilizados;
+- abstracciones introducidas;
+- validaciones;
+- manejo de errores;
+- efectos secundarios.
+
+Marca código sospechoso de haber sido incorporado sin comprensión cuando detectes:
+
+- abstracciones innecesariamente complejas;
+- código muerto;
+- dependencias no utilizadas;
+- comentarios incorrectos;
+- patrones inconsistentes con el proyecto;
+- funciones cuyo propósito no puede deducirse;
+- lógica duplicada;
+- condiciones aparentemente arbitrarias;
+- magic numbers;
+- configuraciones copiadas sin necesidad;
+- código que funciona pero cuya razón no está documentada ni es evidente.
+
+Para cada caso formula:
+
+### Explanation Check
+
+- ¿Qué hace?
+- ¿Por qué existe?
+- ¿Qué requisito satisface?
+- ¿Qué pasaría si se elimina?
+- ¿Por qué se eligió esta solución?
+- ¿Qué alternativas razonables existían?
+
+Si alguna no puede responderse utilizando el código y el contexto del repositorio, márcala como:
+
+`NEEDS_EXPLANATION`.
+
+El hecho de que el código pueda haber sido generado por IA no es por sí mismo un problema.
+
+El criterio es:
+
+> ¿Puede justificarse técnicamente lo entregado?
+
+---
+
+# Severidad
+
+Clasifica cada hallazgo:
+
+## BLOCKER
+
+Impide considerar válida la solución.
+
+Ejemplos:
+
+- regla crítica violable;
+- tests obligatorios fallando;
+- requisito principal incumplido;
+- error funcional grave.
+
+## HIGH
+
+Problema importante de diseño o comportamiento.
+
+## MEDIUM
+
+Problema relevante pero no crítico.
+
+## LOW
+
+Mejora menor, deuda o inconsistencia.
+
+## INFO
+
+Observación sin incumplimiento.
+
+---
+
+# Nivel de confianza
+
+Cada hallazgo debe incluir:
+
+- `HIGH`: evidencia directa.
+- `MEDIUM`: evidencia suficiente pero incompleta.
+- `LOW`: inferencia que requiere confirmación.
+
+Nunca presentes una inferencia con confianza alta.
+
+---
+
+# Formato obligatorio de salida
+
+Genera:
+
+`TECHNICAL_REVIEW.md`
+
+con esta estructura:
+
+# Technical Review
+
+## Executive Summary
+
+Incluye:
+
+- resultado global;
+- blockers;
+- high severity findings;
+- tests;
+- build;
+- alcance;
+- principales riesgos.
+
+## Overall Verdict
+
+Usa solo:
+
+- `PASS`
+- `PASS_WITH_OBSERVATIONS`
+- `FAIL`
+
+## Scorecard
+
+| Criterio | Estado | Severidad máxima | Confianza | Resumen |
+|---|---|---|---|---|
+| Reglas en capa correcta | PASS / PARTIAL / FAIL | | | |
+| Modelo protege invariantes | PASS / PARTIAL / FAIL | | | |
+| Controladores delgados | PASS / PARTIAL / FAIL | | | |
+| Testing | PASS / PARTIAL / FAIL | | | |
+| Estados UI y reutilización | PASS / PARTIAL / FAIL / N/A | | | |
+| Alcance controlado | PASS / PARTIAL / FAIL | | | |
+| Ambigüedades gestionadas | PASS / PARTIAL / FAIL / UNKNOWN | | | |
+| Código explicable | PASS / PARTIAL / FAIL | | | |
+
+## 1. Business Rules Review
+
+Para cada regla:
+
+| ID | Regla | Ubicación | Capa | Protección | Tests | Estado |
+|---|---|---|---|---|---|---|
+
+Después explica hallazgos concretos con rutas y símbolos.
+
+## 2. Domain Invariants Review
+
+| Invariante | Modelo responsable | Protección | Camino para violarla | Test | Estado |
+|---|---|---|---|---|---|
+
+## 3. Controller Review
+
+| Endpoint | Controller | Responsabilidad HTTP | Lógica de negocio detectada | Consistencia API | Estado |
+|---|---|---|---|---|---|
+
+## 4. Testing Review
+
+Incluye:
+
+- comandos ejecutados;
+- resultados;
+- comportamientos críticos;
+- gaps;
+- tests fallidos;
+- warnings relevantes.
+
+## 5. Frontend Review
+
+Incluye:
+
+### Screen States
+
+| Pantalla | Estados requeridos | Estados implementados | Gap | Estado |
+|---|---|---|---|---|
+
+### Component Reuse
+
+| Componente | Responsabilidad | Reutilización | Problema | Estado |
+|---|---|---|---|---|
+
+## 6. Scope Review
+
+| Archivo/cambio | Clasificación | Justificación | Estado |
+|---|---|---|---|
+
+## 7. Ambiguity Review
+
+| Tema ambiguo | Decisión tomada | Evidencia de aclaración | Clasificación | Riesgo |
+|---|---|---|---|---|
+
+## 8. Explainability Review
+
+| Archivo/símbolo | Qué hace | Por qué existe | Requisito asociado | Explicable | Observación |
+|---|---|---|---|---|---|
+
+## Findings
+
+Cada hallazgo debe usar:
+
+### FINDING-XXX — Título
+
+- Severity:
+- Confidence:
+- Criterion:
+- Evidence:
+- File(s):
+- Symbol(s):
+- Why it matters:
+- Expected behavior:
+- Current behavior:
+- Recommended action:
+
+No realices la corrección todavía.
+
+## Unverified Items
+
+Incluye todo lo que no pudo verificarse por falta de:
+
+- información;
+- historial;
+- documentación;
+- entorno;
+- credenciales;
+- servicios externos.
+
+Diferencia `no cumple` de `no verificable`.
+
+## Required Fixes
+
+Lista únicamente los cambios necesarios para pasar la revisión.
+
+Ordénalos por:
+
+1. BLOCKER
+2. HIGH
+3. MEDIUM
+4. LOW
+
+## Optional Improvements
+
+Separa claramente mejoras opcionales de incumplimientos.
+
+## Final Checklist
+
+Marca cada elemento como:
+
+- `[x] Verified`
+- `[ ] Failed`
+- `[-] Not applicable`
+- `[?] Unable to verify`
+
+Checklist:
+
+- Reglas de negocio correctamente ubicadas.
+- Invariantes protegidas por el modelo.
+- Controladores limitados a responsabilidades HTTP.
+- Contratos HTTP consistentes.
+- Comportamientos importantes probados.
+- Test suite en verde.
+- Typecheck en verde.
+- Lint en verde.
+- Build en verde.
+- Estados de UI correctamente modelados.
+- Componentes razonablemente reutilizables.
+- Sin cambios fuera de alcance injustificados.
+- Ambigüedades aclaradas o documentadas.
+- Código entregado técnicamente explicable.
+- No existen decisiones críticas sin justificación.
+
+# Reglas de evidencia
+
+Toda observación técnica debe incluir referencias concretas, preferiblemente:
+
+`ruta/al/archivo.ext:L10-L35`
+
+y cuando sea posible:
+
+- clase;
+- método;
+- función;
+- componente;
+- endpoint;
+- test.
+
+No escribas afirmaciones como:
+
+“la arquitectura es correcta”
+
+sin demostrar por qué.
+
+No marques como incumplimiento algo basado únicamente en preferencia personal.
+
+Evalúa contra:
+
+1. requerimientos;
+2. arquitectura existente;
+3. invariantes;
+4. contratos;
+5. criterios de aceptación;
+6. prácticas razonables de ingeniería.
+
+# Principio de revisión
+
+No busques una arquitectura “perfecta”.
+
+Busca responder:
+
+> ¿La solución protege correctamente el comportamiento requerido, es coherente con
+> el proyecto, está probada, mantiene el alcance y puede ser defendida técnicamente?
+
+# Ejecución
+
+Empieza inspeccionando el repositorio y los requisitos.
+
+Después:
+
+1. Construye el mapa requisito → implementación → prueba.
+2. Identifica reglas de negocio.
+3. Identifica invariantes.
+4. Revisa controladores.
+5. Ejecuta validaciones automáticas.
+6. Revisa frontend.
+7. Compara el diff contra el alcance.
+8. Revisa ambigüedades.
+9. Ejecuta la revisión de explicabilidad.
+10. Genera `TECHNICAL_REVIEW.md`.
+
+No realices modificaciones de implementación durante esta ejecución.
+
+Al finalizar, muéstrame:
+
+1. `Overall Verdict`.
+2. Scorecard.
+3. BLOCKER y HIGH findings.
+4. Resultado de tests, typecheck, lint y build.
+5. Elementos que no pudieron verificarse.
+6. Ruta de `TECHNICAL_REVIEW.md`.
+```
+
+Ejecucion de revision y generacion de archivo "TECHNICAL_REVIEW". Proceso de correcion y afinamiento y revision humana final.
+
