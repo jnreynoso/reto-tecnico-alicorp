@@ -1,4 +1,8 @@
-# Reto Alicorp · Estrategia de solución
+# Reto Alicorp · Estrategia de solución                                                                                                           
+                                                                                                                                                        
+  • Frontend: http://localhost:5175                                                                                                                  
+  • Gestión manual: http://localhost:5175/?manual=1                                                                                                  
+  • Backend: http://localhost:3001                                                                                                                                                                                             
 
 Mi primera tarea fue definir cómo pedirle ayuda a la IA. Partí de una instrucción breve, la afiné con el propio modelo y usé el resultado para diseñar una estrategia de implementación. Después, delegué la ejecución por etapas en Codex y contrasté el trabajo generado con los criterios del reto.
 
