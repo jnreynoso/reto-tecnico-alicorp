@@ -47,6 +47,13 @@
 ## P6 verificado
 - Clones temporales con HEAD exactos backend `b76cca75cf167840ed7fc25560e394a170b1ec08` y frontend `ecc875a196d477bb4fe6065f57edcccd50aa2f21`.
 - Instalación `pnpm install --frozen-lockfile` exit 0 en ambos; backend lint/build/test:unit exit 0 (29/29); frontend build/test/lint exit 0 (7/7). `git fsck` exit 0, `git status --short` vacío en ambos clones.
+
+## Revisión de hallazgos — 2026-12-18
+- Corregidos los hallazgos FINDING-001…011: precisión/invariantes monetarias, concurrencia del repositorio en memoria, validación de dominio, envelope HTTP, ciclo de vida UI, formateo, typecheck y shadcn/ui. FINDING-012 permanece como observación de aceptación externa; la vista base queda en `/` y las herramientas manuales en `/?manual=1`.
+- Re-verificación: backend 44/44 pruebas, lint, typecheck y build GREEN; frontend 14/14 pruebas, lint, typecheck y build GREEN. El primer `pnpm test:unit` dentro del sandbox falló al crear workers (`spawn EPERM`); se repitió fuera del sandbox y completó 14 suites en verde.
+- Smoke HTTP exitoso contra el backend aislado en 3001 con cuenta sintética: abrir 201, abono 201, descuadre 400 sin mutación, cierre exacto 201 y lectura final CLOSED. La instancia 3000/datos preexistentes no se tocó.
+- El host de automatización del navegador no permitió ver el árbol UI; no se afirma recorrido visual. Vite aislado sigue disponible en 5175 apuntando a API 3001; conservar los procesos 3000/5174.
+- Resultado y matriz de los doce hallazgos: `TECHNICAL_REVIEW_RECHECK.md`. Aceptación externa de los enunciados/alcance y futura garantía transaccional de otra base de datos siguen por confirmar.
 - A15–A16 verificados. El postinstall original de Nest muestra aviso/assert de libuv en Windows, instalación exit 0 y pruebas completas exitosas. No se cambiaron dependencias del backend.
 - Procesos propios de verificación detenidos. Entrega local: `account-management-backend/` y `movimientos-ui/`, cada uno con `.git`. No se publicaron ni enviaron archivos. Revisar NOTA.md y practicar la explicación antes de entregar.
 
